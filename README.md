@@ -53,6 +53,3 @@ cd amazon-sales-analysis
 
 This analysis provided actionable insights for product strategy, helping understand customer behavior, review dynamics, and price sensitivity across categories.
 
-## 📎 Report
-
-[🔗 View the Full HTML Report](Link)
